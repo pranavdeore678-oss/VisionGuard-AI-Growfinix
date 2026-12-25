@@ -7,10 +7,10 @@ PPE (Personal Protective Equipment) detection web app using a trained **YOLOv11*
 - Colab path: `/content/drive/MyDrive/VisionGuard_AI/best.pt`
 
 ## Load Weights in Colab
-'''python
+```python
 from google.colab import drive
 from ultralytics import YOLO
 
 drive.mount('/content/drive')
 model = YOLO('/content/drive/MyDrive/VisionGuard_AI/best.pt')
-'''
+```
